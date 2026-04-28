@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "862202633903",
+    "firebase_url": "https://fir-test-d9ecc.firebaseio.com",
+    "project_id": "fir-test-d9ecc",
+    "storage_bucket": "fir-test-d9ecc.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:862202633903:android:382710a77d479b2226be5a",
+        "android_client_info": {
+          "package_name": "com.AbdulManan.test.FirebaseTest"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "862202633903-hvdb69jrfgu7vhe65d6q6v1v3295agoi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIxO2xwN7TItOqtKNavRD-b3BKG8qE8-0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "862202633903-hvdb69jrfgu7vhe65d6q6v1v3295agoi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:862202633903:android:dcfc8f6d06d58d2f26be5a",
+        "android_client_info": {
+          "package_name": "com.android.engage_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "862202633903-hvdb69jrfgu7vhe65d6q6v1v3295agoi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIxO2xwN7TItOqtKNavRD-b3BKG8qE8-0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "862202633903-hvdb69jrfgu7vhe65d6q6v1v3295agoi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:862202633903:android:172a2b8c32cc2bf026be5a",
+        "android_client_info": {
+          "package_name": "com.example.trackizer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "862202633903-hvdb69jrfgu7vhe65d6q6v1v3295agoi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIxO2xwN7TItOqtKNavRD-b3BKG8qE8-0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "862202633903-hvdb69jrfgu7vhe65d6q6v1v3295agoi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

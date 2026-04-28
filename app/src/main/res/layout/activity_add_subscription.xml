@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+<!--        <variable-->
+<!--            name="viewModel"-->
+<!--            type="com.example.trackizer.view.ui.activity.new_subscription.AddSubscriptionViewModel" />-->
+
+
+    </data>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/bg_color">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/appbar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center">
+
+                <FrameLayout
+                    android:id="@+id/ivNotification"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="end"
+                    android:background="?attr/selectableItemBackground">
+
+                    <ImageView
+                        android:id="@+id/iv_back"
+                        android:layout_width="@dimen/_25sdp"
+                        android:layout_height="@dimen/_22sdp"
+                        android:layout_marginEnd="@dimen/_8sdp"
+                        android:layout_marginRight="@dimen/_8sdp"
+                        android:padding="@dimen/_5sdp"
+                        android:layout_gravity="center_vertical"
+                        android:src="@drawable/ic_back_arrow"
+                        app:tint="@color/white" />
+
+                    <TextView
+                        android:id="@+id/tv_appbar_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_horizontal"
+                        android:gravity="center"
+                        android:text="@string/add_new_subscription"
+                        android:textColor="@android:color/white"
+                        android:textSize="@dimen/_16sdp"/>
+                </FrameLayout>
+
+            </androidx.appcompat.widget.Toolbar>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_10sdp"/>
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:paddingHorizontal="@dimen/_20sdp"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="@dimen/_100sdp"
+                        android:layout_height="@dimen/_100sdp"
+                        android:layout_gravity="center"
+                        android:visibility="gone"
+                        android:orientation="vertical">
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent">
+
+                            <RelativeLayout
+                                android:layout_width="@dimen/_100sdp"
+                                android:layout_height="@dimen/_100sdp"
+
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent">
+
+                                <ImageView
+                                    android:id="@+id/iv_image"
+                                    android:layout_width="@dimen/_100sdp"
+                                    android:layout_height="@dimen/_100sdp"
+                                    android:background="@drawable/rounded_border"
+                                    android:layout_gravity="center"
+                                    android:layout_marginStart="@dimen/_4sdp"
+                                    android:layout_marginTop="@dimen/_4sdp"
+                                    android:layout_marginEnd="@dimen/_4sdp"
+                                    android:layout_marginBottom="@dimen/_4sdp" />
+
+                            </RelativeLayout>
+
+                            <LinearLayout
+                                android:id="@+id/ll_add_image"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical"
+                                android:background="@drawable/rounded_sides"
+                                android:backgroundTint="@color/white"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintEnd_toEndOf="parent">
+
+                                <ImageView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:src="@drawable/ic_add"
+                                    app:tint="@color/black"
+                                    app:layout_constraintBottom_toBottomOf="parent"
+                                    app:layout_constraintEnd_toEndOf="parent" />
+
+                            </LinearLayout>
+
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    </LinearLayout>
+
+                    <Space
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/_12sdp"/>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/tl_price"
+                        style="@style/inputLayoutDesignOutlinedBox"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:hint="Price"
+                        android:textSize="@dimen/_12sdp"
+                        app:hintTextAppearance="@style/HintTextAppearanceBold">
+
+                        <EditText
+                            android:id="@+id/et_price"
+                            style="@style/editTextOutlinedBox"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:clickable="true"
+                            android:enabled="true"
+                            android:focusable="true"
+                            android:hint="Write Here"
+                            android:textSize="@dimen/_12sdp"
+                            android:inputType="number"
+                            android:textColorHint="@color/grayishText"
+                            android:maxLines="2" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <Space
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/_8sdp"/>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/tl_currency"
+                        style="@style/inputLayoutDesignOutlinedBoxExposedDropdownMenu"
+                        android:layout_height="wrap_content"
+                        android:hint="Currency"
+                        app:hintTextAppearance="@style/HintTextAppearanceBold">
+
+                        <AutoCompleteTextView
+                            android:id="@+id/autoComplete"
+                            style="@style/AutoCompleteTextViewOutlinedBox"
+                            android:background="@null"
+                            android:fontFamily="Medium"
+                            android:textSize="@dimen/_12sdp"
+                            android:hint="Select Dropdown" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <Space
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/_8sdp"/>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/tl_name"
+                        style="@style/inputLayoutDesignOutlinedBox"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:hint="Name"
+                        android:textSize="@dimen/_12sdp"
+                        app:hintTextAppearance="@style/HintTextAppearanceBold">
+
+                        <EditText
+                            android:id="@+id/et_name"
+                            style="@style/editTextOutlinedBox"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:clickable="true"
+                            android:enabled="true"
+                            android:focusable="true"
+                            android:hint="Write Here"
+                            android:textSize="@dimen/_12sdp"
+                            android:inputType="text"
+                            android:textColorHint="@color/grayishText"
+                            android:maxLines="2" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <Space
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/_8sdp"/>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/tl_description"
+                        style="@style/inputLayoutDesignOutlinedBox"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:hint="Description"
+                        android:textSize="@dimen/_12sdp"
+                        app:hintTextAppearance="@style/HintTextAppearanceBold">
+
+                        <EditText
+                            android:id="@+id/et_description"
+                            style="@style/editTextOutlinedBox"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:clickable="true"
+                            android:enabled="true"
+                            android:focusable="true"
+                            android:hint="Write Here"
+                            android:textSize="@dimen/_12sdp"
+                            android:inputType="text"
+                            android:textColorHint="@color/grayishText"
+                            android:maxLines="2" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <Space
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/_8sdp"/>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/tl_billing_type"
+                        style="@style/inputLayoutDesignOutlinedBoxExposedDropdownMenu"
+                        android:layout_height="wrap_content"
+                        android:hint="Billing Type"
+                        app:hintTextAppearance="@style/HintTextAppearanceBold">
+
+                        <AutoCompleteTextView
+                            android:id="@+id/autoComplete_billing_type"
+                            style="@style/AutoCompleteTextViewOutlinedBox"
+                            android:background="@null"
+                            android:fontFamily="Medium"
+                            android:textSize="@dimen/_12sdp"
+                            android:hint="Select Billing Type" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <Space
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/_8sdp"/>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/tl_date"
+                        style="@style/inputLayoutDesignOutlinedBox"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:hint="Date"
+                        android:textSize="@dimen/_12sdp"
+                        app:hintTextAppearance="@style/HintTextAppearanceBold">
+
+                        <EditText
+                            android:id="@+id/et_date"
+                            style="@style/editTextOutlinedBox"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:clickable="true"
+                            android:enabled="true"
+                            android:editable="false"
+                            android:focusable="false"
+                            android:hint="Select Date"
+                            android:textSize="@dimen/_12sdp"
+                            android:inputType="text"
+                            android:textColorHint="@color/grayishText"
+                            android:maxLines="2" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+<!--                    <Space-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="@dimen/_8sdp"/>-->
+
+<!--                    <com.google.android.material.textfield.TextInputLayout-->
+<!--                        android:id="@+id/tl_note"-->
+<!--                        style="@style/inputLayoutDesignOutlinedBox"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:layout_marginTop="@dimen/_5sdp"-->
+<!--                        android:hint="Note"-->
+<!--                        android:textSize="@dimen/_12sdp"-->
+<!--                        app:hintTextAppearance="@style/HintTextAppearanceBold">-->
+
+<!--                        <EditText-->
+<!--                            android:id="@+id/et_note"-->
+<!--                            style="@style/editTextOutlinedBox"-->
+<!--                            android:layout_marginTop="@dimen/_10sdp"-->
+<!--                            android:clickable="true"-->
+<!--                            android:enabled="true"-->
+<!--                            android:focusable="true"-->
+<!--                            android:hint="Write Here"-->
+<!--                            android:textSize="@dimen/_12sdp"-->
+<!--                            android:inputType="text"-->
+<!--                            android:textColorHint="@color/grayishText"-->
+<!--                            android:maxLines="2" />-->
+<!--                    </com.google.android.material.textfield.TextInputLayout>-->
+
+                    <Space
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/_20sdp"/>
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/btn_submit"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="@dimen/_32sdp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        android:clickable="true"
+                        app:cardElevation="@dimen/_10sdp"
+                        app:cardCornerRadius="@dimen/_40sdp"
+                        android:outlineAmbientShadowColor="@color/btn_orange_bg_color"
+                        android:outlineSpotShadowColor="@color/btn_orange_bg_color"
+                        android:focusable="true">
+
+                        <!-- Button Inside CardView -->
+                        <view
+                            android:id="@+id/btn"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_48sdp"
+                            class="android.widget.Button"
+                            android:textAllCaps="false"
+                            android:textStyle="bold"
+                            android:background="@drawable/signup_btn_bg"
+                            android:fontFamily="@font/inter"
+                            android:text="@string/add_subscription"
+                            android:textColor="@color/white"
+                            android:foreground="@drawable/circular_ripple_bg"
+                            android:textSize="@dimen/_12ssp" />
+                    </androidx.cardview.widget.CardView>
+
+                </LinearLayout>
+
+            </ScrollView>
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+</layout>

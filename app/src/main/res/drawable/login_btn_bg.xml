@@ -1,0 +1,5 @@
+<!-- res/drawable/button_rounded.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/btn_login_bg_color" />
+    <corners android:radius="@dimen/_40sdp"/> <!-- Adjust this value for more or less rounding -->
+</shape>

@@ -1,0 +1,119 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Trackizer" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimaryDark">@color/bg_color</item>
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.Trackizer" parent="Base.Theme.Trackizer" />
+
+    <style name="Theme.MyTheme" parent="Base.Theme.AppCompat.Light">
+        <item name="android:windowDisablePreview">true</item>
+        <item name="actionMenuTextColor">@color/white</item>
+        <item name="android:actionMenuTextColor">@color/white</item>
+        <item name="android:navigationBarColor" tools:targetApi="21">@color/colorPrimary</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimary</item>
+        <item name="colorAccent">@color/colorPrimary</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+        <item name="colorControlNormal">@color/colorPrimary</item>
+<!--        <item name="bottomSheetDialogTheme">@style/AppBottomSheetDialogTheme</item>-->
+<!--        <item name="android:datePickerDialogTheme">@style/AppTheme.DatePickerDialog</item>-->
+<!--        <item name="android:alertDialogTheme">@style/AppTheme.AlertDialog</item>-->
+    </style>
+
+    <style name="inputLayoutDesignOutlinedBox" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="android:layout_marginTop">@dimen/_10sdp</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/_10sdp</item>
+        <item name="android:labelTextSize">@dimen/_10sdp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="boxStrokeWidthFocused">2px</item>
+        <item name="boxStrokeWidth">2px</item>
+        <item name="expandedHintEnabled">false</item>
+        <item name="hintTextColor">@color/white</item>
+        <item name="android:textColorHint">@color/grey</item>
+        <item name="boxBackgroundColor">@color/bg_color</item>
+        <!--        <item name="boxStrokeColor">@color/stroke_input_layout_outlined_box</item>-->
+        <item name="fontFamily">Medium</item>
+
+    </style>
+
+    <style name="inputLayoutDesignOutlinedBoxExposedDropdownMenu" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="android:layout_marginTop">@dimen/_5sdp</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/_10sdp</item>
+        <item name="android:labelTextSize">@dimen/_10sdp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="boxStrokeWidthFocused">2px</item>
+        <item name="boxStrokeWidth">2px</item>
+        <item name="expandedHintEnabled">false</item>
+        <item name="hintTextColor">@color/white</item>
+        <item name="boxBackgroundColor">@color/bg_color</item>
+        <!--        <item name="boxStrokeColor">@color/stroke_input_layout_outlined_box</item>-->
+        <item name="hintTextAppearance">?attr/textAppearanceCaption</item>
+        <item name="android:textColorHint">@color/white</item>
+        <item name="fontFamily">Medium</item>
+        <item name="endIconDrawable">@drawable/ic_arrow_drop_down</item>
+    </style>
+
+    <style name="editTextOutlinedBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/_12sdp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textColorHint">@color/white</item>
+        <!--        <item name="android:paddingTop">@dimen/value_15</item>-->
+        <!--        <item name="android:paddingBottom">@dimen/value_5</item>-->
+        <item name="android:paddingTop">@dimen/_10sdp</item>
+        <item name="android:paddingBottom">@dimen/_10sdp</item>
+        <!--        <item name="android:singleLine">true</item>-->
+        <!--        <item name="android:maxLines">1</item>-->
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:layout_marginTop">@dimen/_10sdp</item>
+    </style>
+
+    <style name="AutoCompleteTextViewOutlinedBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/_10sdp</item>
+        <item name="android:textColor">@color/white</item>
+        <!--        <item name="android:textColorHint">@color/stroke_input_layout_outlined_box</item>-->
+        <item name="hintTextAppearance">?attr/textAppearanceCaption</item>
+        <item name="android:inputType">none</item>
+        <item name="fontFamily">Medium</item>
+        <item name="android:paddingTop">@dimen/_10sdp</item>
+        <item name="android:paddingBottom">@dimen/_10sdp</item>
+        <item name="android:gravity">center_vertical</item>
+    </style>
+
+    <style name="HintTextAppearanceBold" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">@dimen/_10sdp</item>
+        <item name="fontFamily">Bold</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Theme.Fab_Bottom_app_bar" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#0F9D58</item>
+        <item name="colorPrimaryVariant">#0F9D58</item>
+        <item name="colorOnPrimary">#000</item>
+    </style>
+
+    <style name="RoundFAB" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="android:radius">40dp</item>
+    </style>
+    <style name="roundedCornersImageView" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/_10sdp</item>
+    </style>
+
+    <style name="CustomAlertDialog" parent="Theme.AppCompat.Light.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/dialog_bg_rounded</item>
+    </style>
+</resources>

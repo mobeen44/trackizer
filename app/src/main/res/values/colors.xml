@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bg_color">#1C1C23</color>
+    <color name="btn_orange_bg_color">#FF7966</color>
+    <color name="btn_login_bg_color">#323239</color>
+    <color name="colorPrimary">#1C1C23</color>
+    <color name="bottom_nav_bar_color">#444456</color>
+    <color name="grayishText">#83839C</color>
+    <color name="accentColor">#FFA699</color>
+    <color name="purpleColor">#AD7BFF</color>
+    <color name="lightGreen">#7DFFEE</color>
+    <color name="terms_and_conditions_color">#666680</color>
+    <color name="white_50">#B3FFFFFF</color>
+    <color name="bottom_nav_color">#414151</color>
+    <color name="green_color">#06B255</color>
+    <color name="green_color_20">#3306B255</color>
+    <color name="red_color">#FF0000</color>
+    <color name="red_color_20">#33FF0000</color>
+    <color name="bg_profile_fields_color">#292933</color>
+</resources>

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_gravity="center"
+    android:orientation="vertical"
+    android:paddingHorizontal="@dimen/_20sdp"
+    android:gravity="center">
+
+    <Space
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/_30sdp"/>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_delete_icon">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_width="@dimen/_50sdp"
+            android:layout_height="@dimen/_50sdp"
+            android:src="@drawable/ic_delete_outline"
+            android:layout_margin="@dimen/_24sdp"
+            android:tint="@color/red_color"/>
+
+    </LinearLayout>
+
+    <Space
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/_30sdp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/delete_account_dialog_title"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_16sdp"/>
+
+    <Space
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/_30sdp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:weightSum="2"
+        android:layout_marginBottom="@dimen/_32sdp"
+        android:orientation="horizontal">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cv_no"
+            android:layout_width="0dp"
+            android:layout_weight="0.9"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            app:cardElevation="0dp"
+            app:cardCornerRadius="@dimen/_40sdp"
+            android:outlineAmbientShadowColor="@color/btn_orange_bg_color"
+            android:outlineSpotShadowColor="@color/btn_orange_bg_color"
+            app:cardBackgroundColor="@android:color/transparent"
+            android:focusable="true">
+
+            <!-- Button Inside CardView -->
+            <view
+                android:id="@+id/btn_no"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_48sdp"
+                class="android.widget.Button"
+                android:textAllCaps="false"
+                android:textStyle="bold"
+                android:background="@drawable/outline_btn_bg"
+                android:fontFamily="@font/inter"
+                android:text="@string/no"
+                android:textColor="@color/white"
+                android:foreground="@drawable/circular_ripple_bg"
+                android:textSize="@dimen/_12ssp" />
+        </androidx.cardview.widget.CardView>
+
+        <Space
+            android:layout_height="wrap_content"
+            android:layout_width="0dp"
+            android:layout_weight="0.2"/>
+
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cv_yes"
+            android:layout_width="0dp"
+            android:layout_weight="0.9"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            app:cardElevation="@dimen/_10sdp"
+            app:cardCornerRadius="@dimen/_40sdp"
+            android:outlineAmbientShadowColor="@color/btn_orange_bg_color"
+            android:outlineSpotShadowColor="@color/btn_orange_bg_color"
+            android:focusable="true">
+
+            <!-- Button Inside CardView -->
+            <view
+                android:id="@+id/btn_yes"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_48sdp"
+                class="android.widget.Button"
+                android:textAllCaps="false"
+                android:textStyle="bold"
+                android:background="@drawable/signup_btn_bg"
+                android:fontFamily="@font/inter"
+                android:text="@string/yes"
+                android:textColor="@color/white"
+                android:foreground="@drawable/circular_ripple_bg"
+                android:textSize="@dimen/_12ssp" />
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+
+
+
+</LinearLayout>

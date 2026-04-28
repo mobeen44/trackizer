@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+
+    <application
+        android:name=".view.MyApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Trackizer"
+        tools:targetApi="31">
+        <activity
+            android:name=".view.ui.activity.about_us.AboutUsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.ui.activity.terms_and_conditions.TermsAndConditionsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.ui.settings.SettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.ui.activity.notifications.NotificationsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.ui.activity.edit_profile.EditProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.ui.activity.my_profile.MyProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.ui.activity.new_subscription.AddSubscriptionActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.AlarmSetActivity"
+            android:exported="false" />
+        <activity
+            android:name=".base.BaseActivity"
+            android:exported="false" /> <!-- PhoneSignUpActivity -->
+        <activity
+            android:name=".view.ui.activity.home.HomeActivity"
+            android:exported="false"
+            android:label="@string/title_activity_home"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".view.SplashActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <receiver
+            android:name=".broadcast_receivers.Notification"
+            android:enabled="true" />
+        <receiver android:name=".receiver.AlarmReceiver" />
+        <receiver
+            android:name=".broadcast_receivers.BootReceiver"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name=".services.FirebaseMessagingService"
+            android:exported="false"
+            android:permission="android.permission.VIBRATE">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+    </application>
+
+</manifest>

@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">Trackizer</string>
+    <string name="app_desc">Track all your subscriptions in one place.
+Stay ahead with real-time updates and alerts!</string>
+    <string name="signup_txt">Create Your Account</string>
+    <string name="login_txt">I have an account</string>
+    <string name="title_activity_home">HomeActivity</string>
+    <string name="title_home">Home</string>
+    <string name="title_statistics">Statistics</string>
+    <string name="title_subscription">Subscriptions</string>
+    <string name="title_profile">Profile</string>
+    <string name="this_month_bills">This Month Bills</string>
+    <string name="see_your_budget">See Your Budget</string>
+    <string name="active_subs">Active Subs</string>
+    <string name="highest_subs">Highest Subs</string>
+    <string name="lowest_subs">Lowest Subs</string>
+    <string name="upcoming_payments">Upcoming Payments</string>
+    <string name="view_all">View All</string>
+    <string name="terms_and_condition_txt">By registering, you agree to our Terms of Use. Learn how we collect, use and share your data.</string>
+    <string name="sign_up_with_phone_number">Sign up with Phone number</string>
+    <string name="or">or</string>
+    <string name="full_name">Full Name</string>
+    <string name="name_hint">Name</string>
+    <string name="phone_no">Phone Number</string>
+    <string name="phone_hint">Number</string>
+    <string name="get_started">Get started</string>
+    <string name="sign_in">Sign In</string>
+    <string name="already_have_account">Do you have already an account?</string>
+    <string name="title_activity_dashboard">DashboardActivity</string>
+    <string name="no_statistics_title">No Statistics Yet</string>
+    <string name="no_statistics_description">Your Statistics list is empty. Please refresh after sometimes.</string>
+    <string name="no_subscription_title">No Subscription Yet</string>
+    <string name="no_subscription_description">Your Subscription list is empty. Please refresh after sometimes.</string>
+    <string name="notification_title">No Notifications Yet</string>
+    <string name="notification_description">Your Notification list is empty. Please refresh after sometimes.</string>
+
+    <string name="all">All</string>
+    <string name="monthly">Monthly</string>
+    <string name="quarterly">Quarterly</string>
+    <string name="yearly">Yearly</string>
+
+    <string name="my_profile">My Profile</string>
+    <string name="notification">Notification</string>
+    <string name="notifications">Notifications</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="settings">Settings</string>
+    <string name="logout">Logout</string>
+
+    <!--    add subscription success dialog-->
+    <string name="add_sub_dialog_title">Subscription Added Successfully</string>
+    <string name="add_sub_dialog_details">You have Successfully Added new Subscriptions go to home and enjoy your service</string>
+    <string name="go_to_home">Go to Home</string>
+
+    <!--    Delete Account dialog-->
+    <string name="delete_account_dialog_title">Are you sure you want to delete account?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+
+    <!--    Profile   -->
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="phone_number">Phone Number</string>
+
+    <!--    Settings   -->
+    <string name="terms_and_condition">Terms &amp; Condition</string>
+    <string name="about_us">About Us</string>
+    <string name="delete_account">Delete Account</string>
+    <string name="sync_google_account">Sync With Google Account</string>
+    <string name="currency_change">Change Currency</string>
+
+    <string-array name="subscription_categories">
+        <item>Monthly</item>
+        <item>Quarterly</item>
+        <item>Yearly</item>
+    </string-array>
+    <string name="title_settings_dialog">Permissions Required</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="add_subscription">Add Subscription</string>
+    <string name="add_new_subscription">Add New Subscription</string>
+</resources>
